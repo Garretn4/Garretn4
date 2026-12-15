@@ -3,7 +3,7 @@
 
  ` I have 42 separate side quests this year according to my repository count `
 
-[](https://garretn4.github.io/EconDelta) /
+ [(https://garretn4.github.io/EconDelta)] /
 [Repositories](https://github.com/Garretn4?tab=repositories)
 
 ---
