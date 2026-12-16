@@ -19,7 +19,7 @@ frustration with an existing process.
 learning:
   - auto-ontology
   - semantic data-base reasoning
-  - Orchestrating bilateral digital dexterity to optimize adaptive filament-based footwear retention systems 
+  - Integrating finger coordination with advanced shoelace architecture 
 ```
 
 ### 03 / Selected work
