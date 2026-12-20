@@ -11,7 +11,9 @@
 
 I typically don't understand things, so I reverse engineer my understanding.
 Most of my projects stem from curiosity or frustration with an existing process.
+
 ### 02 / Currently exploring
+Reliability of distributed systems using hybrid post-quantum key exchange for mission-critical communications.
 
 ```yaml
 Questions:
