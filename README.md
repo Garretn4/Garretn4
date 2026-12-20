@@ -29,6 +29,8 @@ learning:
 
 | Project | Description | Status |
 |:---|:---|:---|
+|Semantic Engine | Interpretation of quantitative requirements in unstructured documents| Private
+|Distributed Orchestration| Secure remote orchestration across distributed computing environments | Private
 |PQC-Mapped | Command-line tool supporting CycloneDX CBOM/SBOM compliance asessment and a prioritized migration (FIPS 140-3, TLS 1.3) | Private |
 | Leadpool | Lead distribution and accountability | Private |
 | [FF Analyst](https://github.com/Garretn4/ff_data) | Fantasy football analytics | Public |
@@ -48,12 +50,15 @@ learning:
 ### 05 / Approach
 
 1. See a gap.
-2. Find solutions to my problem.
-3. Reflect on what's been done well and expound upon it.
-4. Verify and troubleshoot for hours.
+2. Find solutions and data applicable to the problem.
+3. Expound upon it.
+4. Verify and troubleshoot.
 
-> Give me reason to prove me wrong.
->
+<blockquote>
+  <p align="center">
+    <em>The people I've met and the places I've been are all what make me the man I so proudly am.</em>
+  </p>
+</blockquote>
 
 
 ---
