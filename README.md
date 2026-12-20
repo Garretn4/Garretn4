@@ -32,6 +32,7 @@ learning:
 |Semantic Engine | Interpretation of quantitative requirements in unstructured documents| Private
 |Distributed Orchestration| Secure remote orchestration across distributed computing environments | Private
 |PQC-Mapped | Command-line tool supporting CycloneDX CBOM/SBOM compliance asessment and a prioritized migration (FIPS 140-3, TLS 1.3) | Private |
+| [EconDelta](https://garretn4.github.io/EconDelta/) | GDP, job growth and the question of who's funding our economy | Public |
 | Leadpool | Lead distribution and accountability | Private |
 | [FF Analyst](https://github.com/Garretn4/ff_data) | Fantasy football analytics | Public |
 | [Market Monitor](https://github.com/Garretn4/binance-triangular-arbitrage) | Real-time cross-exchange price monitoring and arbitrage simulation | Public |
