@@ -55,11 +55,7 @@ learning:
 3. Expound upon it.
 4. Verify and troubleshoot.
 
-<blockquote>
-  <p align="center">
-    <em>The people I've met and the places I've been are all what make me the man I so proudly am.</em>
-  </p>
-</blockquote>
+
 
 
 ---
